@@ -1,0 +1,1012 @@
+/*
+    Author: Dominick Rodriguez
+    Stylesheet for Place Holda registration.html
+*/
+
+/* CSS Reset */
+body, header, nav, main, footer, h1, h2, div, img, ul, ol, dl, dt, dd, figure, figcaption, section, aside, blockquote, table, tr, th, td, p {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* Style rules for body and images */
+body {
+    background-color: #000;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Style rules for header */
+header {
+    background-color: #000;
+    min-height: 0;
+    height: auto;
+    text-align: center;
+    padding: clamp(0.75rem, 2vw, 1.5rem);
+}
+
+header img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: min(100%, 420px);
+    max-height: clamp(70px, 14vw, 150px);
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+header h1 {
+    color: #ccc;
+    font-family: "Francois One", sans-serif;
+    font-size: 1.8em;
+}
+
+header p {
+    color: #ccc;
+    font-family: "Roboto Slab", serif;
+}
+
+/* Style rules for navigation */
+nav {
+    padding: 1%;
+    margin-bottom: 1%;
+}
+
+nav ul {
+    list-style-type: none;
+    text-align: center;
+}
+
+nav li {
+    font-size: 1.5em;
+    font-family: "Francois One", sans-serif;
+    border-top: 1px solid #fff;
+}
+
+nav li:first-child {
+    border-top: none;
+}
+
+nav li a {
+    display: block;
+    color: #fff;
+    padding: 0.5em 1em;
+    text-decoration: none;
+}
+
+/* Style rules for main content */
+main {
+    background-color: #5df476;
+    padding: 2%;
+    font-size: 1.15em;
+    font-family: "Roboto Slab", serif;
+}
+
+main figure {
+    width: 100%;
+    max-width: 900px;
+    min-width: 0;
+    margin: 0 auto 2%;
+}
+
+main figure img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+main figcaption {
+    background-color: #000;
+    color: #fff;
+    padding: 2%;
+    text-align: center;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 1em;
+    font-weight: bold;
+}
+
+section {
+    padding: 2%;
+    border-bottom: 1px solid #ccc;
+}
+
+section h2 {
+    text-align: center;
+    font-family: "Francois One", sans-serif;
+    margin-bottom: 2%;
+}
+
+section p {
+    margin-bottom: 2%;
+}
+
+section ul, section ol {
+    margin-left: 10%;
+}
+
+section li {
+    padding: 1%;
+}
+
+dt {
+    font-weight: bold;
+}
+
+dd {
+    padding: 0.5% 1% 2% 0;
+}
+
+/* Style rules for hours table */
+table {
+    border: 1px solid #000;
+    border-collapse: collapse;
+    margin: 0 auto;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #000;
+    padding: 2%;
+    text-align: center;
+}
+
+th {
+    background-color: #000;
+    color: #fff;
+    font-size: 1.05em;
+}
+
+tr:nth-child(odd) {
+    background-color: #dd7230;
+}
+
+/* Style rules for featured review */
+aside {
+    text-align: center;
+    font-size: 1.1em;
+    font-style: italic;
+    font-weight: bold;
+    padding: 2%;
+    background-color: rgba(204, 204, 204, 0.5);
+    box-shadow: 5px 5px 8px #000;
+    text-shadow: 5px 5px 5px #b3b3b3;
+    border-radius: 0 15px;
+    margin: 2%;
+}
+
+aside h2 {
+    font-family: "Francois One", sans-serif;
+}
+
+aside p {
+    margin-top: 2%;
+}
+
+.workout-main {
+    background-color: #f3eee4;
+    color: #352f25;
+}
+
+.workout-heading {
+    text-align: center;
+    margin: 0 auto 1.5rem;
+    max-width: 850px;
+}
+
+.workout-heading h2 {
+    color: #596044;
+    margin-bottom: 0.6rem;
+}
+
+.workout-heading p {
+    line-height: 1.6;
+}
+
+.workout-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+.workout-card {
+    background-color: #fffdf8;
+    border: 1px solid #e5d8c5;
+    border-radius: 14px;
+    padding: clamp(1rem, 2.5vw, 1.75rem);
+    box-shadow: 0 4px 12px rgba(53, 47, 37, 0.08);
+    min-width: 0;
+}
+
+.workout-card h3 {
+    color: #596044;
+    margin-bottom: 0.75rem;
+}
+
+.workout-image {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+.workout-controls label {
+    display: block;
+    font-weight: bold;
+    margin: 1rem 0 0.4rem;
+}
+
+.workout-controls select, .workout-controls button {
+    width: 100%;
+    padding: 0.8rem;
+    border-radius: 8px;
+    font-family: "Roboto Slab", serif;
+    font-size: 1rem;
+}
+
+.workout-controls select {
+    border: 1px solid #c4a889;
+    background-color: #fffdf8;
+    color: #352f25;
+}
+
+.workout-controls button {
+    margin-top: 1.25rem;
+    border: none;
+    background-color: #596044;
+    color: #fffdf8;
+    font-family: "Francois One", sans-serif;
+    cursor: pointer;
+}
+
+.workout-controls button:hover, .workout-controls button:focus {
+    background-color: #684b37;
+}
+
+#workout-results {
+    background-color: #f3eee4;
+    border-radius: 10px;
+    padding: 1rem;
+    min-height: 150px;
+}
+
+#workout-results ol {
+    margin: 0.75rem 0 0 1.5rem;
+}
+
+#workout-results li {
+    padding: 0.45rem 0;
+    line-height: 1.5;
+}
+
+.workout-note {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+@media screen and (max-width: 767px) {
+    .workout-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .workout-image {
+        height: 200px;
+    }
+}
+
+/* Style rules for footer */
+footer {
+    clear: left;
+    background-color: #000;
+    padding: 1%;
+}
+
+footer p {
+    font-size: 0.75em;
+    text-align: center;
+    color: #fff;
+    padding: 0 1em;
+}
+
+footer p a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Media Query for Tablet Viewport */
+@media screen and (min-width: 630px), print {
+    header {
+        padding-bottom: 2%;
+    }
+
+    nav li {
+        border-top: none;
+        display: inline-block;
+        border-right: 1px solid #fff;
+    }
+
+    nav li:last-child {
+        border-right: none;
+    }
+
+    nav li a {
+        padding: 0.1em 0.75em;
+    }
+
+    section ul, section ol {
+        margin: 0 0 4% 10%;
+    }
+
+    table {
+        width: 80%;
+    }
+
+    aside {
+        font-size: 1.25em;
+    }
+}
+
+/* Media Query for Desktop Viewport */
+@media screen and (min-width: 1015px), print {
+    header {
+        width: 25%;
+        float: left;
+        padding-bottom: 0;
+    }
+
+    nav {
+        float: right;
+        width: 70%;
+        margin: 4em 1em 0 0;
+    }
+
+    nav ul {
+        text-align: right;
+    }
+
+    nav li {
+        border: none;
+    }
+
+    nav li a {
+        padding: 0.5em 1em;
+    }
+
+    nav li a:hover {
+        color: #000;
+        background-color: #fff;
+    }
+
+    main {
+        clear: left;
+    }
+
+    header h1 {
+        font-size: 1.8em;
+    }
+
+    main figure {
+        max-width: 900px;
+    }
+}
+
+/* Media Query for Large Desktop Viewports */
+@media screen and (min-width: 1921px) {
+    #container {
+        width: 1920px;
+        margin: 0 auto;
+    }
+}
+
+/* Contact page layout and styling */
+.contact-layout {
+    margin-top: 3%;
+}
+
+#contact, #form {
+    margin-bottom: 3%;
+    padding: 5%;
+    border-radius: 12px;
+}
+
+contact {
+    background-color: #f7f1e8;
+    border: 1px solid #e2d5c3;
+}
+
+#form {
+    background-color: #fffaf3;
+    border: 1px solid #e2d5c3;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+#contact h2, #form h2 {
+    margin-bottom: 4%;
+    color: #563b2b;
+    text-align: center;
+}
+
+#contact article {
+    padding: 4% 0;
+    border-bottom: 1px solid #dfd1c0;
+}
+
+#contact article:last-child {
+    border-bottom: none;
+}
+
+#contact article h3 {
+    margin-bottom: 2%;
+    color: #8a4b2a;
+    text-align: left;
+    font-size: 1.05em;
+}
+
+#contact article p {
+    margin-bottom: 1%;
+    line-height: 1.6;
+}
+
+#contact a {
+    color: #8a4b2a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+/* Contact page map iframe */
+#contact iframe {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 250px;
+    margin: 3% 0;
+    border: 0;
+}
+
+/* Shared form styling for all pages */
+.registration-form-section > p, #form > p {
+    margin-bottom: 3%;
+    line-height: 1.6;
+}
+
+form {
+    width: 100%;
+    margin: 0;
+}
+
+form fieldset {
+    padding: 4%;
+    border: 1px solid #d8c6b2;
+    border-radius: 8px;
+}
+
+form fieldset legend {
+    padding: 0 2%;
+    color: #563b2b;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+form label {
+    display: block;
+    padding-top: 2%;
+    margin-bottom: 1%;
+    color: #44352c;
+    font-weight: bold;
+}
+
+form input:not([type="submit"]):not([type="radio"]):not([type="checkbox"]), form select, form textarea {
+    display: block;
+    width: 100%;
+    padding: 3%;
+    margin-bottom: 2%;
+    border: 1px solid #cbb9a6;
+    border-radius: 6px;
+    background-color: #fff;
+    font-family: "Roboto Slab", serif;
+    font-size: 0.9em;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form input:focus, form select:focus, form textarea:focus {
+    outline: 2px solid #b8794d;
+    border-color: #8a4b2a;
+}
+
+form input[type="submit"], form button[type="submit"] {
+    display: block;
+    width: 100%;
+    margin: 4% 0 0;
+    padding: 3%;
+    border: none;
+    border-radius: 6px;
+    background-color: #8a4b2a;
+    color: #fff;
+    font-family: "Francois One", sans-serif;
+    font-size: 1.05em;
+    cursor: pointer;
+}
+
+form input[type="submit"]:hover, form button[type="submit"]:hover {
+    background-color: #563b2b;
+}
+
+/* Side-by-side contact information and form on tablet and desktop */
+@media screen and (min-width: 630px), print {
+    .contact-layout {
+        display: grid;
+        grid-template-columns: 0.85fr 1.4fr;
+        grid-gap: 3%;
+        align-items: start;
+    }
+
+    #contact, #form {
+        margin-bottom: 0;
+        padding: 4%;
+    }
+}
+
+/* Keep the contact layout readable on smaller screens */
+@media screen and (max-width: 629px) {
+    .contact-layout {
+        display: block;
+    }
+}
+
+
+/* Responsive sizing and overflow protection shared by every page */
+main, section, article, aside, .contact-layout, .registration-layout, #contact, #form, .registration-form-section {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.contact-layout, .registration-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: clamp(1rem, 2.5vw, 2rem);
+    width: 100%;
+}
+
+.contact-layout > *, .registration-layout > * {
+    min-width: 0;
+    max-width: 100%;
+}
+
+main img, section img, article img, aside img, figure img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+iframe, video, embed, object {
+    display: block;
+    max-width: 100%;
+}
+
+iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    min-height: 220px;
+    border: 0;
+}
+
+form, fieldset, form input, form select, form textarea, form button {
+    min-width: 0;
+    max-width: 100%;
+}
+
+form input:not([type="submit"]):not([type="radio"]):not([type="checkbox"]), form select, form textarea {
+    width: 100%;
+}
+
+form input[type="radio"], form input[type="checkbox"] {
+    width: auto;
+    max-width: 100%;
+    margin-right: 0.4em;
+}
+
+table {
+    width: 100%;
+    max-width: 100%;
+    table-layout: fixed;
+    overflow-wrap: anywhere;
+}
+
+th, td {
+    overflow-wrap: anywhere;
+    word-break: normal;
+}
+
+p, li, dd, dt, figcaption, label, a {
+    overflow-wrap: anywhere;
+}
+
+@media screen and (min-width: 630px) {
+    .contact-layout, .registration-layout {
+        grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.4fr);
+        align-items: start;
+    }
+}
+
+@media screen and (max-width: 629px) {
+    main {
+        padding: clamp(0.75rem, 3vw, 1.25rem);
+        font-size: 1rem;
+    }
+
+    nav li {
+        font-size: clamp(1rem, 4vw, 1.25rem);
+    }
+
+    table {
+        font-size: 0.85em;
+    }
+
+    th,
+    td {
+        padding: 0.55rem 0.35rem;
+    }
+
+    #contact,
+    #form {
+        padding: clamp(0.75rem, 3vw, 1.25rem);
+    }
+}
+
+@media screen and (min-width: 1921px) {
+    #container {
+        width: min(100%, 1920px);
+        margin: 0 auto;
+    }
+}
+
+:root {
+    --earth-cream: #f3eee4;
+    --earth-sand: #e5d8c5;
+    --earth-tan: #c4a889;
+    --earth-brown: #684b37;
+    --earth-dark: #352f25;
+    --earth-olive: #596044;
+    --earth-sage: #879078;
+    --earth-white: #fffdf8;
+}
+
+body {
+    background-color: var(--earth-cream);
+    color: var(--earth-dark);
+}
+
+header, footer {
+    background-color: var(--earth-dark);
+}
+
+header h1, header p, footer p, footer p a {
+    color: var(--earth-cream);
+}
+
+nav {
+    background-color: var(--earth-olive);
+    margin-bottom: 0;
+    padding: 10px;
+}
+
+nav li {
+    border-color: var(--earth-sand);
+}
+
+nav li a {
+    color: var(--earth-white);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+nav li a:hover, nav li a:focus {
+    color: var(--earth-dark);
+    background-color: var(--earth-sand);
+}
+
+main {
+    background-color: var(--earth-cream);
+    color: var(--earth-dark);
+    padding: clamp(1rem, 3vw, 2rem);
+}
+
+main figure figcaption {
+    background-color: var(--earth-brown);
+    color: var(--earth-white);
+}
+
+section {
+    background-color: var(--earth-white);
+    border: 1px solid var(--earth-sand);
+    border-radius: 14px;
+    padding: clamp(1rem, 2.5vw, 1.75rem);
+    margin-bottom: 1.25rem;
+    box-shadow: 0 4px 12px rgba(53, 47, 37, 0.08);
+}
+
+section h2, aside h2 {
+    color: var(--earth-olive);
+}
+
+section p {
+    line-height: 1.6;
+}
+
+aside {
+    background-color: var(--earth-sand);
+    color: var(--earth-dark);
+    border: 1px solid var(--earth-tan);
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(53, 47, 37, 0.08);
+    text-shadow: none;
+}
+
+table {
+    border: 1px solid var(--earth-tan);
+    border-radius: 8px;
+    border-collapse: collapse;
+    overflow: hidden;
+    background-color: var(--earth-white);
+}
+
+th {
+    background-color: var(--earth-olive);
+    color: var(--earth-white);
+    border-color: var(--earth-sand);
+}
+
+td {
+    border-color: var(--earth-sand);
+}
+
+tr:nth-child(odd) {
+    background-color: #f1e9dc;
+}
+
+tr:nth-child(even) {
+    background-color: var(--earth-white);
+}
+
+.registration-main > .registration-intro {
+    margin-bottom: 1.25rem;
+}
+
+.registration-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr);
+    gap: clamp(1rem, 2.5vw, 1.5rem);
+    align-items: start;
+    width: 100%;
+}
+
+.registration-layout > section {
+    min-width: 0;
+    max-width: 100%;
+    margin: 0;
+}
+
+.registration-image {
+    align-self: start;
+}
+
+.registration-image img {
+    width: 100%;
+    max-height: 620px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.registration-form-section {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.registration-layout > section:last-child {
+    grid-column: 1 / -1;
+}
+
+.registration-form-section form fieldset {
+    margin-bottom: 1rem;
+    background-color: #fbf8f1;
+    border-color: var(--earth-sand);
+}
+
+.registration-form-section form fieldset legend {
+    color: var(--earth-olive);
+}
+
+.registration-form-section form label {
+    color: var(--earth-dark);
+}
+
+form input:not([type="submit"]):not([type="radio"]):not([type="checkbox"]), form select, form textarea {
+    border-color: var(--earth-tan);
+    background-color: var(--earth-white);
+    color: var(--earth-dark);
+}
+
+form input:focus, form select:focus, form textarea:focus {
+    outline: 2px solid var(--earth-sage);
+    border-color: var(--earth-olive);
+}
+
+form input[type="submit"], form button[type="submit"] {
+    background-color: var(--earth-olive);
+    color: var(--earth-white);
+    border-radius: 8px;
+}
+
+form input[type="submit"]:hover, form button[type="submit"]:hover {
+    background-color: var(--earth-brown);
+}
+
+#contact, #form {
+    background-color: var(--earth-white);
+    border: 1px solid var(--earth-sand);
+    box-shadow: 0 4px 12px rgba(53, 47, 37, 0.08);
+}
+
+#contact h2, #form h2 {
+    color: var(--earth-olive);
+}
+
+#contact article h3, #contact a {
+    color: var(--earth-brown);
+}
+
+#contact article {
+    border-color: var(--earth-sand);
+}
+
+/* Keep cards stacked on phones to prevent cramped content and overflow. */
+@media screen and (max-width: 767px) {
+    .registration-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .registration-image, .registration-form-section, .registration-layout > section:last-child {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .registration-image img {
+        max-height: 360px;
+    }
+
+    section {
+        border-radius: 10px;
+    }
+}
+
+/* Give the image, form and plan cards more room on wider screens. */
+@media screen and (min-width: 768px) {
+    .registration-layout {
+        grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr);
+    }
+
+    .registration-layout > section:last-child {
+        grid-column: 1 / -1;
+    }
+}
+
+
+/* Header logo and tagline arranged inside a circular brown badge */
+header {
+    background-color: var(--earth-brown);
+    width: min(100%, 290px);
+    aspect-ratio: 1 / 1;
+    height: auto;
+    border-radius: 50%;
+    margin: 1rem auto;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    float: none;
+    text-align: center;
+}
+
+header img {
+    max-width: 75%;
+    max-height: 105px;
+    margin: 0 auto 0.35rem;
+    object-fit: contain;
+}
+
+header h1 {
+    font-size: 1.5em;
+    line-height: 1.15;
+    margin-bottom: 0.25rem;
+}
+
+header p {
+    line-height: 1.3;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    text-align: center;
+}
+
+nav li {
+    border-top: none;
+}
+
+nav li a {
+    text-align: center;
+}
+
+nav a.active {
+    background-color: var(--earth-brown);
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+@media screen and (min-width: 1015px) {
+    header {
+        width: 290px;
+        height: 290px;
+        margin: 1rem auto;
+        float: left;
+    }
+
+    nav {
+        float: right;
+        width: calc(100% - 320px);
+        min-height: 190px;
+        margin: 1rem 0;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+}
+
+@media screen and (max-width: 629px) {
+    header {
+        width: min(100%, 260px);
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+
+    nav li {
+        width: 100%;
+    }
+}

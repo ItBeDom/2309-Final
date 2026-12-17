@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<!-- This website was created by: Dominick Rodriguez -->
+<html lang="en">
+<head>
+    <title>Workout Randomizer | Place Holda</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css?family=Francois+One|Roboto+Slab&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" type="image/png" href="favicon.ico">
+    <script src="scripts/scripts.js" defer></script>
+
+    <style>
+        /* Styles for the workout randomizer page */
+        
+    </style>
+</head>
+
+<body>
+    <div id="container">
+
+        <!-- Header area: kept consistent with the Place Holda homepage -->
+        <header>
+            <a href="index.html">
+                <img src="images/logo.png" alt="Place Holda logo" height="220" width="297">
+            </a>
+            <h1>Place Holda</h1>
+            <p>Here to help you find,</p>
+            <p>and obtain the true you.</p>
+        </header>
+
+        <!-- Navigation area -->
+        <nav>
+            <ul>
+                <li><a href="index.html">About Us</a></li>
+                <li><a href="register.html">Membership Registration</a></li>
+                <li><a href="creativity.html" aria-current="page" class="active">Workout Randomizer</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main content: an interactive workout generator -->
+        <main class="workout-main">
+            <section class="workout-heading">
+                <h2>Workout Randomizer</h2>
+                <p>
+                    Not sure what to work on today? Choose a workout category and let
+                    Place Holda create a short workout for you. Each time you press the
+                    button, a new set of exercises will be selected at random.
+                </p>
+            </section>
+
+            <div class="workout-layout">
+                <section class="workout-card">
+                    <h3>Build Your Workout</h3>
+                    <img class="workout-image" src="images/gym3.jpg"
+                         alt="Personal trainer demonstrating a fitness exercise">
+
+                    <div class="workout-controls">
+                        <label for="workout-category">Choose a workout category:</label>
+                        <select id="workout-category">
+                            <option value="all">Surprise Me - Any Category</option>
+                            <option value="upper">Upper Body</option>
+                            <option value="lower">Lower Body</option>
+                            <option value="core">Core</option>
+                            <option value="cardio">Cardio</option>
+                        </select>
+
+                        <button type="button" id="generate-workout">Generate Workout</button>
+                    </div>
+
+                    <p class="workout-note">
+                        How to use it: select a category from the menu, then click
+                        <strong>Generate Workout</strong>. Try again to get a different
+                        combination of exercises.
+                    </p>
+                </section>
+
+                <section class="workout-card" aria-live="polite">
+                    <h3>Your Random Workout</h3>
+                    <div id="workout-results">
+                        <p>Your workout will appear here. Select a category and press
+                        Generate Workout to get started.</p>
+                    </div>
+                    <p class="workout-note">
+                        Start with a light warm-up, use a weight or pace that you can
+                        control, and take breaks when needed. Adjust the exercises to
+                        match your current fitness level.
+                    </p>
+                </section>
+            </div>
+        </main>
+
+        <!-- Footer area -->
+        <footer>
+            <p class="credits">Photos by
+                <a href="https://unsplash.com/photos/woman-lifting-barbell-jO6vBWX9h9Y" target="_blank" rel="noopener noreferrer">Sven Mieke</a>
+                <a href="https://unsplash.com/illustrations/hand-gripping-black-kettlebell-cQfKw1M1epw" target="_blank" rel="noopener noreferrer">Public domain vectors</a>
+                on Unsplash (Unsplash License)</p>
+            </p>
+            <p>&copy; Copyright 2026. All Rights Reserved.</p>
+            <p><a href="mailto:PlaceHolda@workout.net">PlaceHolda@workout.net</a></p>
+        </footer>
+
+    </div>
+</body>
+</html>
